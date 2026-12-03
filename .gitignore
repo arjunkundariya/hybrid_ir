@@ -1,0 +1,17 @@
+# data and caches (re-created by the code)
+data/
+cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# notebooks / OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# zips are not source code
+*.zip
